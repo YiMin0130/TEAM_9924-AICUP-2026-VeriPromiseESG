@@ -1,0 +1,34 @@
+{
+  "input_files": [
+    "qwen_six_stf.csv",
+    "qwen_stf.csv",
+    "roberta.csv"
+  ],
+  "num_rows": 2000,
+  "method": "equal_weight_hard_voting",
+  "tie_break": "use_first_file: qwen_six_stf.csv",
+  "task_stats": {
+    "promise_status": {
+      "disagreement_count": 279,
+      "tie_count": 0
+    },
+    "verification_timeline": {
+      "disagreement_count": 868,
+      "tie_count": 52
+    },
+    "evidence_status": {
+      "disagreement_count": 449,
+      "tie_count": 18
+    },
+    "evidence_quality": {
+      "disagreement_count": 626,
+      "tie_count": 38
+    }
+  },
+  "changed_by_consistency_rules": {
+    "promise_status": 0,
+    "verification_timeline": 0,
+    "evidence_status": 0,
+    "evidence_quality": 0
+  }
+}
